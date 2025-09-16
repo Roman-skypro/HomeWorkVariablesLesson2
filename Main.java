@@ -27,13 +27,13 @@ public class Main {
         short num5 = -159;
         short num6 = 27897;
         byte num7 = 67;
-        System.out.println(+num1+" подходит тип double");
-        System.out.println(+num2+" подходит тип long");
-        System.out.println(+num3+" подходит тип double");
-        System.out.println(+num4+" подходит тип short");
-        System.out.println(+num5+" подходит тип short");
-        System.out.println(+num6+" подходит тип short");
-        System.out.println(+num7+" подходит тип byte");
+        System.out.println(num1+ " подходит тип double");
+        System.out.println(num2+" подходит тип long");
+        System.out.println(num3+" подходит тип double");
+        System.out.println(num4+" подходит тип short");
+        System.out.println(num5+" подходит тип short");
+        System.out.println(num6+" подходит тип short");
+        System.out.println(num7+" подходит тип byte");
 // задача 3
         byte ludmilaPav = 23;
         byte annaSer= 27;
@@ -92,8 +92,8 @@ public class Main {
         int daysAt500 = totalWeightLoss / lossPerDay2; // 14
         double averageDays = (daysAt250 + daysAt500) / 2.0; // 21.0
 
-        System.out.println(+daysAt250+" дней для похудения на 7 кг при потере по 250 г в день");
-        System.out.println(+ daysAt500+ " Дней для похудения на 7 кг при потере по 500 г в день");
+        System.out.println(daysAt250+" дней для похудения на 7 кг при потере по 250 г в день");
+        System.out.println(daysAt500+ " Дней для похудения на 7 кг при потере по 500 г в день");
         System.out.println("В среднем потребуется " + averageDays + " день");
         //Задача 8
         // Исходные зарплаты
