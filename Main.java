@@ -5,7 +5,6 @@ public class Main {
         //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
         // to see how IntelliJ IDEA suggests fixing it.
         System.out.println("Переменные. Урок 2. Домашняя Работа!");
-        System.out.println("Переменные. Урок 2.");
 // Переменные урок 2.
 //  Задача 1  Объявите переменные типа int, byte, short, long, float, double.
         int a = 5;
