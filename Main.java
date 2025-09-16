@@ -102,7 +102,7 @@ public class Main {
         int salaryKristina = 76230;
 
         // Маша
-        float newSalaryMasha = salaryMasha * 1.10f ;
+        float newSalaryMasha = salaryMasha *1.10f ;
         float oldYearIncomeMasha = salaryMasha * 12;
         float newYearIncomeMasha = newSalaryMasha * 12;
         float diffMasha = newYearIncomeMasha - oldYearIncomeMasha;
